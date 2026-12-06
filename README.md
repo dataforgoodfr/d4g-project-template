@@ -11,11 +11,10 @@ Dockerfile  une seule image : FastAPI sert l'API sous /api et le site pour le re
 ## Démarrer
 
 ```bash
-docker compose up=
+docker compose up --watch
 ```
 
 Le site est sur http://localhost:3000, la doc de l'API sur http://localhost:3000/api/docs.
-
 
 Hooks pre-commit : `uvx pre-commit install`.
 
