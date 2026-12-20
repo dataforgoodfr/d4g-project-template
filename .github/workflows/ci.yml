@@ -17,7 +17,7 @@ jobs:
     uses: dataforgoodfr/d4g-ci/.github/workflows/ci-pre-commit.yml@78c8a2f1d7d00b899e5102919668aa4a00b93543 # v0.2.0
 
   backend:
-    uses: dataforgoodfr/d4g-ci/.github/workflows/ci-python.yml@78c8a2f1d7d00b899e5102919668aa4a00b93543 # v0.2.0
+    uses: dataforgoodfr/d4g-ci/.github/workflows/ci-python.yml@5c1b107338feae8fd0fb579c0e4b8e37744ce78d # v0.3.0
     with:
       working-directory: backend
 
